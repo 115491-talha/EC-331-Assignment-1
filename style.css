@@ -5,7 +5,7 @@ body {
   background-color: #fafafa;
 }
 
-a:hover {
+nav > a:hover {
   text-decoration: none;
   background: white;
   color: #333;
@@ -13,7 +13,7 @@ a:hover {
   padding: 2px;
 }
 
-a:visited {
+nav > a:visited {
   text-decoration: none;
 }
 
